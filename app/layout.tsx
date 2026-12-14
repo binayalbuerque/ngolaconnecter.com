@@ -9,8 +9,16 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
-  title: 'Platforms Starter Kit',
-  description: 'Next.js template for building a multi-tenant SaaS.'
+  title: 'NgolaConnecter | Comunidade, cultura e oportunidades',
+  description:
+    'Uma plataforma para aproximar pessoas, talentos, projectos e oportunidades em Angola e na diáspora.',
+  metadataBase: new URL('https://ngolaconnecter.com'),
+  openGraph: {
+    title: 'NgolaConnecter',
+    description: 'A comunidade angolana conecta-se aqui.',
+    type: 'website',
+    locale: 'pt_AO'
+  }
 };
 
 export default function RootLayout({
@@ -19,7 +27,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="pt-AO">
       <body className={`${geistSans.variable} antialiased`}>
         {children}
         <SpeedInsights />
