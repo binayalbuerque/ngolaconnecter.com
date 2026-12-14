@@ -12,7 +12,7 @@ A aplicação usa Next.js App Router e está organizada para crescer a partir de
 - **Recursos:** novidades, perguntas frequentes e regras da comunidade.
 - **Institucional:** quem somos, parcerias e contacto.
 
-As páginas públicas já estão disponíveis nas rotas descritas no mapa do projecto. A página de submissão é, por enquanto, informativa: o envio de propostas requer uma API e um processo de moderação, que ainda não estão configurados.
+As páginas públicas já estão disponíveis nas rotas descritas no mapa do projecto. O envio de propostas, autenticação e publicação de conteúdo ainda requerem backend e moderação.
 
 ## Desenvolvimento local
 
@@ -31,6 +31,8 @@ Para validar a aplicação antes de publicar:
 pnpm build
 ```
 
-## Publicação
+## Configuração e publicação
 
-O projecto está preparado para deployment na Vercel. Ligue o repositório, publique a aplicação e configure `ngolaconnecter.com` como domínio no painel do provedor. A configuração DNS e os serviços de backend devem ser adicionados quando forem definidos.
+Copie `.env.example` para `.env.local` apenas para desenvolvimento e consulte `docs/DEPLOYMENT.md` para a sequência de implantação.
+
+O domínio deve ser configurado no provedor de alojamento após o primeiro deployment. DNS e HTTPS não devem ser configurados antes de o servidor existir; secrets e credenciais devem permanecer no painel do provedor.
