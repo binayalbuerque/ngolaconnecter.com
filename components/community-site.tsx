@@ -108,6 +108,12 @@ export function getPage(href: string) {
   return pages.find((page) => page.href === href);
 }
 
+export function getStaticPages() {
+  return pages.map((page) => ({
+    slug: page.href.split('/').filter(Boolean)
+  }));
+}
+
 function Header() {
   return (
     <header className="site-header">

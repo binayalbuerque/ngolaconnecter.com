@@ -1,8 +1,12 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { getPage, SectionPage } from '@/components/community-site';
+import { getPage, getStaticPages, SectionPage } from '@/components/community-site';
 
 type Props = { params: Promise<{ slug: string[] }> };
+
+export function generateStaticParams() {
+  return getStaticPages();
+}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;

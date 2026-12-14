@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "NgolaConnecter",
+  "short_name": "Ngola",
+  "description": "Uma comunidade para Angola e a diáspora.",
+  "lang": "pt-AO",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#123c35",
+  "icons": [
+    {
+      "src": "/icons/ngola-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
